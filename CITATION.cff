@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "META-CORE Hardening v3: Reference Architecture and Invariant-Verified Core for Safe Autonomous Agents"
+message: "If you use this software, architecture specification, or invariant test suite in your work, please cite it as below."
+type: software
+authors:
+  - given-names: "Sergey"
+    family-names: "Bogdanov"
+    orcid: "https://orcid.org/0009-0002-6923-2160"
+repository-code: "https://github.com/Sega757/Meta-core-hardening-v3"
+license: Apache-2.0
+version: "3.0.0"
+date-released: "2026-12-15"
+abstract: >-
+  META-CORE Hardening v3 is a reference architecture and hardened Python core
+  for deterministic, auditable AI agent execution. It decouples Control,
+  Execution, Reasoning, Data, and Observability planes with execution-plane
+  exclusive SQLite WAL storage, dual JSON Schema validation, capability tokens
+  with compare-and-swap (CAS) state transitions, loop detection, context
+  budgeting, decoupled systemd telemetry synchronization, and the L-E-J-D-A-S
+  security framework documented across 16 Architecture Decision Records (ADRs)
+  and verified by control and data invariant test suites.
+keywords:
+  - ai agent security
+  - multi-agent architecture
+  - deterministic state ledger
+  - sqlite wal
+  - capability tokens
+  - invariant testing
+  - observability
+  - architecture decision records
